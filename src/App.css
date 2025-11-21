@@ -1,0 +1,22 @@
+.App {
+  min-height: 100vh;
+}
+
+.hover-shadow {
+  transition: box-shadow 0.3s ease;
+}
+
+.hover-shadow:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+@media print {
+  .print-voucher {
+    border: 1px solid #000;
+    padding: 20px;
+  }
+  
+  .no-print {
+    display: none !important;
+  }
+}
